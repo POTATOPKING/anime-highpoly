@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.blend
+*.blend[0-9]*
+*.glb
+*.glTF
+*.hairmesh
+*.safetensors
+.env
+.venv/
+runtime/
+outputs/
+.DS_Store
+Thumbs.db

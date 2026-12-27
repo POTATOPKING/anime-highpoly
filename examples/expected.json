@@ -1,0 +1,6 @@
+{
+  "source": "Synthetic example / expected",
+  "front": {"scalp_y": 40, "eye_y": 96, "chin_y": 130, "sole_y": 720, "head_w": 69, "shoulder_w": 177, "span_w": 664, "arm_l_y": 174, "wrist_l_y": 175, "trim_w": 205, "hem_w": 302},
+  "side": {"eye_y": 96, "chin_y": 130, "sole_y": 720},
+  "back": {"sole_y": 720, "span_w": 664, "trim_w": 205}
+}

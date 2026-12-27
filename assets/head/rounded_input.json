@@ -1,0 +1,896 @@
+{
+ "controls": [
+  "jaw",
+  "taper",
+  "projection",
+  "length",
+  "cheek"
+ ],
+ "samples": [
+  {
+   "angle": 0,
+   "z": -104,
+   "side": 1,
+   "holdout": false,
+   "u": 16.0
+  },
+  {
+   "angle": 0,
+   "z": -104,
+   "side": -1,
+   "holdout": false,
+   "u": 16.0
+  },
+  {
+   "angle": 15,
+   "z": -104,
+   "side": 1,
+   "holdout": true,
+   "u": 30.72100858175349
+  },
+  {
+   "angle": 15,
+   "z": -104,
+   "side": -1,
+   "holdout": true,
+   "u": 3.1390182055836164
+  },
+  {
+   "angle": 30,
+   "z": -104,
+   "side": 1,
+   "holdout": false,
+   "u": 46.2
+  },
+  {
+   "angle": 30,
+   "z": -104,
+   "side": -1,
+   "holdout": false,
+   "u": -9.4
+  },
+  {
+   "angle": 45,
+   "z": -104,
+   "side": 1,
+   "holdout": true,
+   "u": 60.58871581508256
+  },
+  {
+   "angle": 45,
+   "z": -104,
+   "side": -1,
+   "holdout": true,
+   "u": -21.409830328810536
+  },
+  {
+   "angle": 60,
+   "z": -104,
+   "side": 1,
+   "holdout": false,
+   "u": 72.0
+  },
+  {
+   "angle": 60,
+   "z": -104,
+   "side": -1,
+   "holdout": false,
+   "u": -31.8
+  },
+  {
+   "angle": 75,
+   "z": -104,
+   "side": 1,
+   "holdout": true,
+   "u": 79.41946882516805
+  },
+  {
+   "angle": 75,
+   "z": -104,
+   "side": -1,
+   "holdout": true,
+   "u": -39.53654441063166
+  },
+  {
+   "angle": 90,
+   "z": -104,
+   "side": 1,
+   "holdout": false,
+   "u": 82.0
+  },
+  {
+   "angle": 90,
+   "z": -104,
+   "side": -1,
+   "holdout": false,
+   "u": -42.8
+  },
+  {
+   "angle": 0,
+   "z": -100,
+   "side": 1,
+   "holdout": false,
+   "u": 20.2
+  },
+  {
+   "angle": 0,
+   "z": -100,
+   "side": -1,
+   "holdout": false,
+   "u": 20.2
+  },
+  {
+   "angle": 15,
+   "z": -100,
+   "side": 1,
+   "holdout": true,
+   "u": 34.01633011059315
+  },
+  {
+   "angle": 15,
+   "z": -100,
+   "side": -1,
+   "holdout": true,
+   "u": 10.508021344718331
+  },
+  {
+   "angle": 30,
+   "z": -100,
+   "side": 1,
+   "holdout": false,
+   "u": 48.6
+  },
+  {
+   "angle": 30,
+   "z": -100,
+   "side": -1,
+   "holdout": false,
+   "u": 0.6
+  },
+  {
+   "angle": 45,
+   "z": -100,
+   "side": 1,
+   "holdout": true,
+   "u": 62.140993840877485
+  },
+  {
+   "angle": 45,
+   "z": -100,
+   "side": -1,
+   "holdout": true,
+   "u": -9.442265661191412
+  },
+  {
+   "angle": 60,
+   "z": -100,
+   "side": 1,
+   "holdout": false,
+   "u": 73.0
+  },
+  {
+   "angle": 60,
+   "z": -100,
+   "side": -1,
+   "holdout": false,
+   "u": -18.6
+  },
+  {
+   "angle": 75,
+   "z": -100,
+   "side": 1,
+   "holdout": true,
+   "u": 80.01656668051187
+  },
+  {
+   "angle": 75,
+   "z": -100,
+   "side": -1,
+   "holdout": true,
+   "u": -26.16895929168774
+  },
+  {
+   "angle": 90,
+   "z": -100,
+   "side": 1,
+   "holdout": false,
+   "u": 82.4
+  },
+  {
+   "angle": 90,
+   "z": -100,
+   "side": -1,
+   "holdout": false,
+   "u": -29.8
+  },
+  {
+   "angle": 0,
+   "z": -95,
+   "side": 1,
+   "holdout": false,
+   "u": 25.8
+  },
+  {
+   "angle": 0,
+   "z": -95,
+   "side": -1,
+   "holdout": false,
+   "u": 25.8
+  },
+  {
+   "angle": 15,
+   "z": -95,
+   "side": 1,
+   "holdout": true,
+   "u": 37.884996307372
+  },
+  {
+   "angle": 15,
+   "z": -95,
+   "side": -1,
+   "holdout": true,
+   "u": 19.326971982904233
+  },
+  {
+   "angle": 30,
+   "z": -95,
+   "side": 1,
+   "holdout": false,
+   "u": 51.8
+  },
+  {
+   "angle": 30,
+   "z": -95,
+   "side": -1,
+   "holdout": false,
+   "u": 11.6
+  },
+  {
+   "angle": 45,
+   "z": -95,
+   "side": 1,
+   "holdout": true,
+   "u": 64.67132218906241
+  },
+  {
+   "angle": 45,
+   "z": -95,
+   "side": -1,
+   "holdout": true,
+   "u": 3.0262253790893388
+  },
+  {
+   "angle": 60,
+   "z": -95,
+   "side": 1,
+   "holdout": false,
+   "u": 74.6
+  },
+  {
+   "angle": 60,
+   "z": -95,
+   "side": -1,
+   "holdout": false,
+   "u": -5.6
+  },
+  {
+   "angle": 75,
+   "z": -95,
+   "side": 1,
+   "holdout": true,
+   "u": 81.04950943559648
+  },
+  {
+   "angle": 75,
+   "z": -95,
+   "side": -1,
+   "holdout": true,
+   "u": -13.713505330292048
+  },
+  {
+   "angle": 90,
+   "z": -95,
+   "side": 1,
+   "holdout": false,
+   "u": 83.4
+  },
+  {
+   "angle": 90,
+   "z": -95,
+   "side": -1,
+   "holdout": false,
+   "u": -18.8
+  },
+  {
+   "angle": 0,
+   "z": -89,
+   "side": 1,
+   "holdout": false,
+   "u": 33.2
+  },
+  {
+   "angle": 0,
+   "z": -89,
+   "side": -1,
+   "holdout": false,
+   "u": 33.2
+  },
+  {
+   "angle": 15,
+   "z": -89,
+   "side": 1,
+   "holdout": true,
+   "u": 42.46798620769811
+  },
+  {
+   "angle": 15,
+   "z": -89,
+   "side": -1,
+   "holdout": true,
+   "u": 28.62568670597824
+  },
+  {
+   "angle": 30,
+   "z": -89,
+   "side": 1,
+   "holdout": false,
+   "u": 55.6
+  },
+  {
+   "angle": 30,
+   "z": -89,
+   "side": -1,
+   "holdout": false,
+   "u": 22.4
+  },
+  {
+   "angle": 45,
+   "z": -89,
+   "side": 1,
+   "holdout": true,
+   "u": 67.8710272348592
+  },
+  {
+   "angle": 45,
+   "z": -89,
+   "side": -1,
+   "holdout": true,
+   "u": 14.833658424227435
+  },
+  {
+   "angle": 60,
+   "z": -89,
+   "side": 1,
+   "holdout": false,
+   "u": 77.6
+  },
+  {
+   "angle": 60,
+   "z": -89,
+   "side": -1,
+   "holdout": false,
+   "u": 6.8
+  },
+  {
+   "angle": 75,
+   "z": -89,
+   "side": 1,
+   "holdout": true,
+   "u": 84.06466421807055
+  },
+  {
+   "angle": 75,
+   "z": -89,
+   "side": -1,
+   "holdout": true,
+   "u": -0.7158365989035032
+  },
+  {
+   "angle": 90,
+   "z": -89,
+   "side": 1,
+   "holdout": false,
+   "u": 86.6
+  },
+  {
+   "angle": 90,
+   "z": -89,
+   "side": -1,
+   "holdout": false,
+   "u": -4.4
+  },
+  {
+   "angle": 0,
+   "z": -82,
+   "side": 1,
+   "holdout": false,
+   "u": 42.4
+  },
+  {
+   "angle": 0,
+   "z": -82,
+   "side": -1,
+   "holdout": false,
+   "u": 42.4
+  },
+  {
+   "angle": 15,
+   "z": -82,
+   "side": 1,
+   "holdout": true,
+   "u": 48.829614829255455
+  },
+  {
+   "angle": 15,
+   "z": -82,
+   "side": -1,
+   "holdout": true,
+   "u": 39.19817211478608
+  },
+  {
+   "angle": 30,
+   "z": -82,
+   "side": 1,
+   "holdout": false,
+   "u": 60.2
+  },
+  {
+   "angle": 30,
+   "z": -82,
+   "side": -1,
+   "holdout": false,
+   "u": 34.2
+  },
+  {
+   "angle": 45,
+   "z": -82,
+   "side": 1,
+   "holdout": true,
+   "u": 71.51389364433257
+  },
+  {
+   "angle": 45,
+   "z": -82,
+   "side": -1,
+   "holdout": true,
+   "u": 27.987956844324078
+  },
+  {
+   "angle": 60,
+   "z": -82,
+   "side": 1,
+   "holdout": false,
+   "u": 80.8
+  },
+  {
+   "angle": 60,
+   "z": -82,
+   "side": -1,
+   "holdout": false,
+   "u": 21.4
+  },
+  {
+   "angle": 75,
+   "z": -82,
+   "side": 1,
+   "holdout": true,
+   "u": 88.32341519482429
+  },
+  {
+   "angle": 75,
+   "z": -82,
+   "side": -1,
+   "holdout": true,
+   "u": 16.265665634020927
+  },
+  {
+   "angle": 90,
+   "z": -82,
+   "side": 1,
+   "holdout": false,
+   "u": 90.6
+  },
+  {
+   "angle": 90,
+   "z": -82,
+   "side": -1,
+   "holdout": false,
+   "u": 14.2
+  },
+  {
+   "angle": 0,
+   "z": -76,
+   "side": 1,
+   "holdout": false,
+   "u": 48.6
+  },
+  {
+   "angle": 0,
+   "z": -76,
+   "side": -1,
+   "holdout": false,
+   "u": 48.6
+  },
+  {
+   "angle": 15,
+   "z": -76,
+   "side": 1,
+   "holdout": true,
+   "u": 54.01886846566587
+  },
+  {
+   "angle": 15,
+   "z": -76,
+   "side": -1,
+   "holdout": true,
+   "u": 46.281310772048045
+  },
+  {
+   "angle": 30,
+   "z": -76,
+   "side": 1,
+   "holdout": false,
+   "u": 64.2
+  },
+  {
+   "angle": 30,
+   "z": -76,
+   "side": -1,
+   "holdout": false,
+   "u": 42.4
+  },
+  {
+   "angle": 45,
+   "z": -76,
+   "side": 1,
+   "holdout": true,
+   "u": 74.38414773327862
+  },
+  {
+   "angle": 45,
+   "z": -76,
+   "side": -1,
+   "holdout": true,
+   "u": 37.67018953894295
+  },
+  {
+   "angle": 60,
+   "z": -76,
+   "side": 1,
+   "holdout": false,
+   "u": 84.8
+  },
+  {
+   "angle": 60,
+   "z": -76,
+   "side": -1,
+   "holdout": false,
+   "u": 33.2
+  },
+  {
+   "angle": 75,
+   "z": -76,
+   "side": 1,
+   "holdout": true,
+   "u": 93.73884683972095
+  },
+  {
+   "angle": 75,
+   "z": -76,
+   "side": -1,
+   "holdout": true,
+   "u": 29.851824523116274
+  },
+  {
+   "angle": 90,
+   "z": -76,
+   "side": 1,
+   "holdout": false,
+   "u": 96.4
+  },
+  {
+   "angle": 90,
+   "z": -76,
+   "side": -1,
+   "holdout": false,
+   "u": 28.6
+  },
+  {
+   "angle": 0,
+   "z": -70,
+   "side": 1,
+   "holdout": false,
+   "u": 53.8
+  },
+  {
+   "angle": 0,
+   "z": -70,
+   "side": -1,
+   "holdout": false,
+   "u": 53.8
+  },
+  {
+   "angle": 15,
+   "z": -70,
+   "side": 1,
+   "holdout": true,
+   "u": 58.32727767782912
+  },
+  {
+   "angle": 15,
+   "z": -70,
+   "side": -1,
+   "holdout": true,
+   "u": 51.85228846931061
+  },
+  {
+   "angle": 30,
+   "z": -70,
+   "side": 1,
+   "holdout": false,
+   "u": 67.6
+  },
+  {
+   "angle": 30,
+   "z": -70,
+   "side": -1,
+   "holdout": false,
+   "u": 48.8
+  },
+  {
+   "angle": 45,
+   "z": -70,
+   "side": 1,
+   "holdout": true,
+   "u": 76.89178490126812
+  },
+  {
+   "angle": 45,
+   "z": -70,
+   "side": -1,
+   "holdout": true,
+   "u": 45.66548578490855
+  },
+  {
+   "angle": 60,
+   "z": -70,
+   "side": 1,
+   "holdout": false,
+   "u": 85.2
+  },
+  {
+   "angle": 60,
+   "z": -70,
+   "side": -1,
+   "holdout": false,
+   "u": 42.8
+  },
+  {
+   "angle": 75,
+   "z": -70,
+   "side": 1,
+   "holdout": true,
+   "u": 93.60567818407637
+  },
+  {
+   "angle": 75,
+   "z": -70,
+   "side": -1,
+   "holdout": true,
+   "u": 40.61266029729664
+  },
+  {
+   "angle": 90,
+   "z": -70,
+   "side": 1,
+   "holdout": false,
+   "u": 96.4
+  },
+  {
+   "angle": 90,
+   "z": -70,
+   "side": -1,
+   "holdout": false,
+   "u": 39.8
+  },
+  {
+   "angle": 0,
+   "z": -62,
+   "side": 1,
+   "holdout": false,
+   "u": 59.0
+  },
+  {
+   "angle": 0,
+   "z": -62,
+   "side": -1,
+   "holdout": false,
+   "u": 59.0
+  },
+  {
+   "angle": 15,
+   "z": -62,
+   "side": 1,
+   "holdout": true,
+   "u": 63.61527580319673
+  },
+  {
+   "angle": 15,
+   "z": -62,
+   "side": -1,
+   "holdout": true,
+   "u": 57.37990224673312
+  },
+  {
+   "angle": 30,
+   "z": -62,
+   "side": 1,
+   "holdout": false,
+   "u": 71.8
+  },
+  {
+   "angle": 30,
+   "z": -62,
+   "side": -1,
+   "holdout": false,
+   "u": 55.0
+  },
+  {
+   "angle": 45,
+   "z": -62,
+   "side": 1,
+   "holdout": true,
+   "u": 79.90384126537693
+  },
+  {
+   "angle": 45,
+   "z": -62,
+   "side": -1,
+   "holdout": true,
+   "u": 52.67242027114224
+  },
+  {
+   "angle": 60,
+   "z": -62,
+   "side": 1,
+   "holdout": false,
+   "u": 92.0
+  },
+  {
+   "angle": 60,
+   "z": -62,
+   "side": -1,
+   "holdout": false,
+   "u": 50.6
+  },
+  {
+   "angle": 75,
+   "z": -62,
+   "side": 1,
+   "holdout": true,
+   "u": 102.31047925482353
+  },
+  {
+   "angle": 75,
+   "z": -62,
+   "side": -1,
+   "holdout": true,
+   "u": 49.08494502169803
+  },
+  {
+   "angle": 90,
+   "z": -62,
+   "side": 1,
+   "holdout": false,
+   "u": 105.8
+  },
+  {
+   "angle": 90,
+   "z": -62,
+   "side": -1,
+   "holdout": false,
+   "u": 48.6
+  },
+  {
+   "angle": 0,
+   "z": -54,
+   "side": 1,
+   "holdout": false,
+   "u": 63.2
+  },
+  {
+   "angle": 0,
+   "z": -54,
+   "side": -1,
+   "holdout": false,
+   "u": 63.2
+  },
+  {
+   "angle": 15,
+   "z": -54,
+   "side": 1,
+   "holdout": true,
+   "u": 69.22637855256892
+  },
+  {
+   "angle": 15,
+   "z": -54,
+   "side": -1,
+   "holdout": true,
+   "u": 61.5630386011663
+  },
+  {
+   "angle": 30,
+   "z": -54,
+   "side": 1,
+   "holdout": false,
+   "u": 77.0
+  },
+  {
+   "angle": 30,
+   "z": -54,
+   "side": -1,
+   "holdout": false,
+   "u": 59.8
+  },
+  {
+   "angle": 45,
+   "z": -54,
+   "side": 1,
+   "holdout": true,
+   "u": 83.84973258224521
+  },
+  {
+   "angle": 45,
+   "z": -54,
+   "side": -1,
+   "holdout": true,
+   "u": 57.90373267973176
+  },
+  {
+   "angle": 60,
+   "z": -54,
+   "side": 1,
+   "holdout": false,
+   "u": 91.2
+  },
+  {
+   "angle": 60,
+   "z": -54,
+   "side": -1,
+   "holdout": false,
+   "u": 56.4
+  },
+  {
+   "angle": 75,
+   "z": -54,
+   "side": 1,
+   "holdout": true,
+   "u": 101.69101531395616
+  },
+  {
+   "angle": 75,
+   "z": -54,
+   "side": -1,
+   "holdout": true,
+   "u": 55.30496666155751
+  },
+  {
+   "angle": 90,
+   "z": -54,
+   "side": 1,
+   "holdout": false,
+   "u": 105.2
+  },
+  {
+   "angle": 90,
+   "z": -54,
+   "side": -1,
+   "holdout": false,
+   "u": 55.0
+  }
+ ],
+ "initial": {},
+ "prior": 0.12,
+ "tolerance_mm": 0.25
+}

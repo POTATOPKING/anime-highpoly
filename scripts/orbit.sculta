@@ -1,0 +1,4 @@
+units("mm")
+orbit = torus(24,1.8,segs=64,rings=12) | rot(90,0,0)
+inner = torus(16,0.72,segs=64,rings=10) | rot(90,0,0)
+crystal = cyl(11,5,segs=6,axis=y) | rot(0,30,0)

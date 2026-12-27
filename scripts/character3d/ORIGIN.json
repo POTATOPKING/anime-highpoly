@@ -1,0 +1,67 @@
+{
+  "repository": "https://github.com/CheshireMew/character-3d",
+  "revision": "fb4867cd41ef5ee089f1460d5a9d1c9d6844cc24",
+  "license": "MPL-2.0",
+  "files": {
+    "character_probe.py": {
+      "path": "scripts/character_probe.py",
+      "blob": "7beae63db0c5c7a3e7ca64dcc83c90173cc0ba43",
+      "size": 3847
+    },
+    "build_guide.py": {
+      "path": "assets/guide/build_guide.py",
+      "blob": "30e8df0eddde4c791d654f547bda893035737888",
+      "size": 8780
+    },
+    "NOTICE": {
+      "path": "NOTICE",
+      "blob": "ef94ca4c61ea31af5ae79948c8e9d5e3a1d7d991",
+      "size": 261
+    },
+    "LICENSE": {
+      "path": "LICENSE",
+      "blob": "ee6256cdb62a765749a71aae3abea32884301cd1",
+      "size": 16727
+    },
+    "character_materials.py": {
+      "path": "scripts/character_materials.py",
+      "blob": "3226eddfb15f41168e7b53fa1c51141ee710ad54",
+      "size": 8662
+    },
+    "visible_lines.py": {
+      "path": "scripts/visible_lines.py",
+      "blob": "c5e44bdf95cc1ff7160a90f29d51479c1e15767d",
+      "size": 4854
+    },
+    "guide_index.py": {
+      "path": "assets/guide/guide_index.py",
+      "blob": "8e3029dbd976462c9ba6e1966ec153aa29d94c27",
+      "size": 9137
+    },
+    "character_audit.py": {
+      "path": "scripts/character_audit.py",
+      "blob": "6725b9026ae929e4fa9e9c8e34ac62d94274c619",
+      "size": 9453
+    },
+    "character_versions.py": {
+      "path": "scripts/character_versions.py",
+      "blob": "54e9aeb31177afb4f70bdb876dfdbf91b8b9605a",
+      "size": 13074
+    },
+    "base_fit.py": {
+      "path": "scripts/base_fit.py",
+      "blob": "259ba16c3937ee4c616739785638e5369f13b45c",
+      "size": 15246
+    },
+    "base_assets.py": {
+      "path": "scripts/base_assets.py",
+      "blob": "c05127c18c5e78434906dfd1aa7d8733c326c40c",
+      "size": 18217
+    },
+    "base_deform.py": {
+      "path": "scripts/base_deform.py",
+      "blob": "8464ae049629d5ec86f31bdcd8f4c617f1967778",
+      "size": 5722
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+ "sections": [
+  {
+   "name": "cheek",
+   "axis": "z",
+   "at_mm": -51.2,
+   "range_mm": [
+    9.6,
+    55.2,
+    0.2
+   ],
+   "sigma_mm": 0.4
+  },
+  {
+   "name": "nose_lips",
+   "axis": "x",
+   "at_mm": 0.004,
+   "range_mm": [
+    -105.5,
+    -33.7,
+    0.2
+   ],
+   "sigma_mm": 0.4
+  }
+ ]
+}

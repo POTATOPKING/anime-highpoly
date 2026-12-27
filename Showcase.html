@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>冕服角色制作手记 · Anime Highpoly</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI","Microsoft YaHei",sans-serif;color:#322822;background:#f1efe9}
+main{margin:auto;max-width:1450px;padding:0 4vw 32px}header,footer,nav,.label{display:flex;gap:10px;align-items:center}
+header{border-bottom:1px solid #c7b9a6;padding:22px 0;margin-bottom:24px;justify-content:space-between}header b,small{letter-spacing:2.5px;font:600 12px/1.6 "Segoe UI",sans-serif;color:#865b2e}a{color:#805728;text-decoration:none;font-size:14px}a:hover{text-decoration:underline}
+h1{font-family:Georgia,"Songti SC","SimSun",serif;margin:6px 0 10px;font-size:clamp(30px,3.3vw,52px);letter-spacing:-.025em;line-height:1.26}
+nav{overflow:auto;padding:0 0 16px}button{font:inherit;cursor:pointer;border:1px solid #c5b8a6;background:none;color:#49352b;white-space:nowrap;border-radius:24px;padding:9px 17px}nav button{font-size:14px}
+button:hover,button[aria-current="true"]{background:#332b26;color:white;border-color:#332b26}button:disabled{opacity:.36;cursor:default}
+article{display:grid;grid-template-columns: minmax(0,1fr) 300px;gap:24px}aside{align-self:center;padding:12px 0 15px 14px}p{line-height:1.95;font-size:16px;color:#5a483b}h2{margin:10px 0;font-size:25px}
+#stage{position:relative;min-height:280px;height:clamp(420px,60vh,800px);display:flex;align-items:center;justify-content:center;background:#fbfaf7;overflow:hidden;border:1px solid #d5c9b9;border-radius:7px}
+#stage img{display:block;min-width:0;height:100%;width:100%;object-fit:contain}#stage.pair img:first-child{width:40%}#stage.pair img:last-child{width:60%}
+#stage.slide img:last-child{position:absolute;inset:0;clip-path:inset(0 0 0 var(--cut))}#stage.slide:after{content:"";position:absolute;left:var(--cut);top:0;bottom:0;border-left:2px solid #97601e}
+#tools{margin-top:22px;line-height:2}#tools input{display:block;width:100%;accent-color:#805728}#tools .label,footer{justify-content:space-between}footer{margin-top:20px;border-top:1px solid #d5c9b9;padding-top:16px;font-size:14px}
+#originals{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}#originals a{padding-bottom:2px;border-bottom:1px solid #bd9366}
+@media(max-width:850px){article{display:flex;flex-direction:column;gap:6px}aside{align-self:stretch;padding:12px 0}header{margin-bottom:14px}#stage{height:min(58vh,72vw)}p{margin:8px 0}#stage.slide{min-height:180px;height:40vw}}
+</style>
+<main>
+<header><b>ANIME HIGHPOLY　/　REGALIA</b><a href="https://github.com/TIEWANGBA/anime-highpoly" target="_blank" rel="noopener">GitHub ↗</a></header>
+<h1>从一张角色卡到立体冕服</h1>
+<nav aria-label="制作节点"></nav>
+<article>
+<div id="stage"></div>
+<aside aria-live="polite"><small id="chapter"></small><h2></h2><p></p>
+<div id="tools" hidden><div class="label">彩色参考 <span>钢笔稿</span></div><input type="range" min="0" max="100" value="50" aria-label="调整两图分界"></div><div id="originals"></div></aside>
+</article>
+<footer><button id="prev">← 上一页</button><span id="page"></span><button id="next">下一页 →</button></footer>
+</main>
+<script>
+const steps=[
+["原画与实渲","INPUT  /  04.9","先看同一个角色","左边是输入的角色卡。右边是第四阶段的 Blender 实渲，角色保留了冕冠、眼镜和腰佩。移开杯与剑以后，腕口和指尖才有了清楚的测量基准。","pair","card 原画","front 正面实渲"],
+["五组参考","01  /  EARLY STUDY","最初沿用了持物姿势","设定和立体预想各画十二个角度，再从对应的正侧背整理灰模、深度和钢笔稿。下方可分别打开五组早期资料。这些是生成与推断的参考。","single","expected 立体预想","art 设定","clay 灰模","depth 深度","ink 钢笔"],
+["TPOSE","01  /  TURNAROUND","三张图可以一起画错","拖动滑块比较新稿。先回到原画核对头肩，区分颅顶与冠顶、肩峰与肩饰。再对齐鞋底基线，比较臂高、手长、袖底与裙摆。","slide","reference 立体参考","tpose 钢笔三视图"],
+["面部","02  /  FACE","先拿掉遮挡","从长脸母版起步。正面定眉眼和嘴角，转侧看鼻唇与下颌。睑缘、虹膜和瞳孔分开量，遮挡的线段留空。","single","face 正侧实渲","eyes 轮廓对照"],
+["发型与佩戴","03  /  HAIR","镜腿和发束要共用耳后空间","先定位镜梁、镜腿、冠座和珠帘，再排刘海与鬓角。隐藏配件有助于查找问题，最终仍要戴齐检查露额、眼窗和斜侧视线。","single","hair 佩戴三视图","glasses 眼窗"],
+["腰封与宽袖","04  /  CLOTH","一条腰带要看剖面","早期腰封端部穿过下层衣片，围合内外壁后在多个滑杆位置复测。切换到 TPOSE 后，以四条静态悬链线引导袖褶，袖底沿重力下垂。","single","waist 腰封纵剖面","body 灰模","lines 三面叠线"],
+["面料与冠饰","04  /  SURFACE","让高光说明材质","先看袖褶是否成立，再分开处理丝织物、皮革、玉石与金边。调整冕板宽度时，珠帘挂点跟随移动，珠径和垂长保持不变。","single","fabric 材质细节","crown 冕板与珠帘"],
+["肤色","04  /  LIGHT","把底色和受光分开","左图与右图使用相同的机位、灯光和曝光。只减弱皮肤底色的压暗和环境遮蔽，保留鼻侧、下颌与腮红。","single","tone 同光前后","model 正面","angle 斜侧"],
+["阶段成果","04.9  /  REVIEW","回到全身看角色","这是第四阶段待验收实渲。头脸、宽袖和饰品已在模型中组合。当前只展示静态造型，不含手持物、辅助角色和动作验证。完整教程见包内 docs/process.md。","single","final 全身对照","portrait 半身","front 正面"]
+]
+const $=s=>document.querySelector(s),stage=$('#stage'),slider=$('input')
+let current=0
+steps.forEach(([label],i)=>{let button=document.createElement('button');button.textContent=label;button.onclick=()=>show(i);$('nav').append(button)})
+function split(){stage.style.setProperty('--cut',slider.value+'%')}
+function show(index){
+ if(index<0||index>=steps.length)return
+ current=index
+ const [tab,id,title,body,mode,...files]=steps[index]
+ document.querySelectorAll('nav button').forEach((el,i)=>el.setAttribute('aria-current',String(index===i)))
+ $('nav').children[index].scrollIntoView({block:'nearest',inline:'nearest'})
+ $('#chapter').textContent=id;$('h2').textContent=title;$('p').textContent=body
+ stage.className=mode;stage.replaceChildren();$('#originals').replaceChildren()
+ $('#tools').hidden=mode!=='slide';slider.value=50;split()
+ files.forEach((entry,i)=>{
+  const [key,caption]=entry.split(' '),url='docs/images/'+key+'.webp'
+  let a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener';a.textContent=caption+' ↗';$('#originals').append(a)
+  if(i>0&&mode==='single')return
+  let image=document.createElement('img');image.alt=caption;image.src=url;stage.append(image)
+ })
+ $('#prev').disabled=index===0;$('#next').disabled=index===steps.length-1;$('#page').textContent=(index+1)+' / '+steps.length
+}
+slider.oninput=split;$('#prev').onclick=()=>show(current-1);$('#next').onclick=()=>show(current+1)
+document.addEventListener('keydown',e=>{if(e.target===slider)return;if(e.key==='ArrowLeft')show(current-1);if(e.key==='ArrowRight')show(current+1)})
+show(0)
+</script>
+</html>

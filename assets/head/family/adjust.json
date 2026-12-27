@@ -1,0 +1,15 @@
+{
+  "jaw": -0.48,
+  "taper": -0.35,
+  "length": -0.55,
+  "projection": 0.24,
+  "angle": -0.4,
+  "iris": 0.57,
+  "lookX": -0.52,
+  "brow": 0.43,
+  "smile": 0.53,
+  "browArch": 0.35,
+  "openness": 0.48,
+  "midface": -0.42,
+  "zygoma": -0.42
+}

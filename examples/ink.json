@@ -1,0 +1,6 @@
+{
+  "source": "Synthetic example / ink",
+  "front": {"scalp_y": 40, "eye_y": 96, "chin_y": 131, "sole_y": 720, "head_w": 70, "shoulder_w": 175, "span_w": 664, "arm_l_y": 174, "wrist_l_y": 176, "trim_w": 205, "hem_w": 304},
+  "side": {"eye_y": 97, "chin_y": 130, "sole_y": 720},
+  "back": {"sole_y": 720, "span_w": 665, "trim_w": 205}
+}

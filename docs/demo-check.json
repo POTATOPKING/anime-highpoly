@@ -1,0 +1,31 @@
+{
+  "blender": "5.3.1",
+  "source": "Celeste.blend",
+  "parts": 263,
+  "control_mesh_vertices": 57944,
+  "curves": 130,
+  "subdivision": 61,
+  "evaluated": {
+    "meshes": 263,
+    "triangles": 1150916,
+    "vertices": 578388,
+    "dimensions_m": [
+      0.55307,
+      0.40146,
+      1.75023
+    ]
+  },
+  "reimport": {
+    "meshes": 263,
+    "triangles": 1150916,
+    "vertices": 599507,
+    "dimensions_m": [
+      0.55307,
+      0.40146,
+      1.75023
+    ]
+  },
+  "materials": 25,
+  "units_match": true,
+  "triangles_match": true
+}

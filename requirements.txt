@@ -1,0 +1,6 @@
+# Optional CPython tools. The Blender demo and asset preparation use the standard library.
+numpy>=2.2,<2.3
+scipy>=1.15,<2
+Pillow>=11.2,<14
+opencv-python-headless>=4.11,<4.13
+trimesh>=4.5,<5
